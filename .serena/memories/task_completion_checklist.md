@@ -1,0 +1,1 @@
+When a task is completed: review changed Markdown files for accuracy and structure, ensure requested files were written in the correct location, run diagnostics on changed files when available, and inspect git diff/status if needed. No build, test, lint, or format step is required unless the repository later gains tooling.
